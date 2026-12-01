@@ -1,0 +1,99 @@
+{
+  "product": "FlowWall 流壁 — 动态壁纸桌面布局（将夜萧萧 1.0 版）",
+  "repo": "https://github.com/jiangyexiaoxiao/flowwall-releases",
+  "source_repo": "https://github.com/jiangyexiaoxiao/FlowWall",
+  "manifest_version": 1,
+  "latest": "1.6.1",
+  "updated": "2026-11-30",
+  "note": "安装包作为 Release 附件分发（单文件超 GitHub 100MB 限制，不能进仓库正文）。下载后可用 sha256 校验完整性。",
+  "versions": [
+    {
+      "version": "1.6.1",
+      "date": "2026-11-30",
+      "tag": "v1.6.1",
+      "asset": "FlowWall-1.6.1.exe",
+      "size": 122289707,
+      "size_mb": 116.6,
+      "sha256": "465492b77bfa0b6d6bb73447ed4c7eb00603d6bd574e45ecb342e0b97761220d",
+      "download_url": "https://github.com/jiangyexiaoxiao/flowwall-releases/releases/download/v1.6.1/FlowWall-1.6.1.exe",
+      "note": "剑建模精修：3× 超采样、平行刃身 + 平滑收锋、暗钢剖面 + 锐白剑脊、暗钢云头剑格嵌宝石；剑气改为螺旋气尾"
+    },
+    {
+      "version": "1.6.0",
+      "date": "2026-11-30",
+      "tag": "v1.6.0",
+      "asset": "FlowWall-1.6.0.exe",
+      "size": 122286555,
+      "size_mb": 116.6,
+      "sha256": "16bbfc255d64d50869e87fbfad05bebcd958201d4b96a2c3a83d1a6f27999dee",
+      "download_url": "https://github.com/jiangyexiaoxiao/flowwall-releases/releases/download/v1.6.0/FlowWall-1.6.0.exe",
+      "note": "重做为「清风剑气」：四边旋转飞剑、两层旋转剑气、命中插剑；并发上限 + 离屏预渲染 + 空闲停机根治卡顿；移除雷电"
+    },
+    {
+      "version": "1.5.0",
+      "date": "2026-11-30",
+      "tag": "v1.5.0",
+      "asset": "FlowWall-1.5.0.exe",
+      "size": 122286171,
+      "size_mb": 116.6,
+      "sha256": "46eafd7687cf715c8f2ac3d2d2938d9b6b4da12cabddc2105e910ed33c84860f",
+      "download_url": "https://github.com/jiangyexiaoxiao/flowwall-releases/releases/download/v1.5.0/FlowWall-1.5.0.exe",
+      "note": "点击特效「清风剑痕」：弧形月牙斩击 + 电流，剑速 / 时长 / 电流可调"
+    },
+    {
+      "version": "1.4.0",
+      "date": "2026-11-29",
+      "tag": "v1.4.0",
+      "asset": "FlowWall-1.4.0.exe",
+      "size": 122102067,
+      "size_mb": 116.4,
+      "sha256": "c2d7c00d1b6c3336bc78c996e414a3a4e262c071d3e7b9b41de3cee4e28555db",
+      "download_url": "https://github.com/jiangyexiaoxiao/flowwall-releases/releases/download/v1.4.0/FlowWall-1.4.0.exe",
+      "note": "图片静态壁纸、导入入口改为导入文件、点击特效统一入口；删除定制壁纸与龙娘模块"
+    },
+    {
+      "version": "1.3.0",
+      "date": "2026-11-29",
+      "tag": "v1.3.0",
+      "asset": "FlowWall-1.3.0.exe",
+      "size": 218107699,
+      "size_mb": 208.0,
+      "sha256": "857ce152089f2f915e9eb6113b50fcdfbd05655cd17351b7f246127fd94da1e8",
+      "download_url": "https://github.com/jiangyexiaoxiao/flowwall-releases/releases/download/v1.3.0/FlowWall-1.3.0.exe",
+      "note": "桌面挂载稳定性收尾：全屏误判、重启恢复、watchDog 看护"
+    },
+    {
+      "version": "1.2.0",
+      "date": "2026-11-29",
+      "tag": "v1.2.0",
+      "asset": "FlowWall-1.2.0.exe",
+      "size": 218104414,
+      "size_mb": 208.0,
+      "sha256": "5748906776048fbd0ed3e6452510405543cdf5fa2dd7707f7a129b65d4b715d9",
+      "download_url": "https://github.com/jiangyexiaoxiao/flowwall-releases/releases/download/v1.2.0/FlowWall-1.2.0.exe",
+      "note": "桌面层级挂载重做：按 Progman → SHELLDLL_DefView → WorkerW 找宿主，修掉左上角黑块"
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-11-28",
+      "tag": "v1.1.0",
+      "asset": "FlowWall-1.1.0.exe",
+      "size": 190550109,
+      "size_mb": 181.7,
+      "sha256": "293d7bf521d6736f4b767ac2142b4f20e4a388470b6937232a7543ef5dfe36d0",
+      "download_url": "https://github.com/jiangyexiaoxiao/flowwall-releases/releases/download/v1.1.0/FlowWall-1.1.0.exe",
+      "note": "可打包安装（NSIS 免管理员）、托盘、配置持久化"
+    },
+    {
+      "version": "1.0.0",
+      "date": "2026-11-11",
+      "tag": "v1.0.0",
+      "asset": "FlowWall-1.0.0.exe",
+      "size": 121627137,
+      "size_mb": 116.0,
+      "sha256": "ed2f35c80fe6b56a2bd6d849d44f9a57a2a282efbfd395daf2bd631f5b0968f7",
+      "download_url": "https://github.com/jiangyexiaoxiao/flowwall-releases/releases/download/v1.0.0/FlowWall-1.0.0.exe",
+      "note": "初版：本地视频循环播放、可打包"
+    }
+  ]
+}
