@@ -62,8 +62,15 @@ Start-Process -FilePath '.\FlowWall-1.6.1.exe' -ArgumentList @('/S','/D=F:\你�
 
 1. 源码仓改完 → `npm run dist` → 产出 `out/动态壁纸桌面布局-将夜萧萧-<版本>.exe`。
 2. 算 `sha256` 与字节数，更新本仓库 `versions.json`（新版本置顶，同时更新 `latest` / `updated`）。
-3. 建 Release，tag 用 `v<版本>`，标题同 tag，正文写改动说明。
-4. 把 exe 作为附件上传，**附件名用 `FlowWall-<版本>.exe`**（不要用中文原文件名）。
+3. 建 Release，tag 用 `v<版本>`，标题同 tag，正文写改动说明（缺 Release 时下面脚本加 `--create` 会自动建空壳）。
+4. 上传附件（脚本自动重命名成 `FlowWall-<版本>.exe` 并跳过已存在的）：
+
+   ```powershell
+   F:\learnapp\python\python.exe tools\upload_release.py 1.6.1
+   F:\learnapp\python\python.exe tools\upload_release.py 1.6.0 1.5.0 1.4.0      # 批量
+   ```
+
+   `tools/upload_release.py` 复用 `~/.git-credentials` 里的 github.com 凭据，不需要另配 token；单文件约 1.1 MB/s，116 MB 约 110 秒。
 5. commit + push `versions.json` 与 README 表格。
 6. 旧版本永远不要删——它们是回滚路径。
 
