@@ -80,14 +80,22 @@ def upload(ver, create=False):
             return "EXISTS %s（%.1f MB，跳过）" % (name, a["size"] / 1048576)
 
     url = "https://uploads.github.com/repos/%s/releases/%d/assets?name=%s" % (REPO, rel["id"], name)
-    t0 = time.time()
-    with open(exe, "rb") as f:
-        req = urllib.request.Request(url, data=f.read(), method="POST",
-                                     headers={**HDR, "Content-Type": "application/octet-stream"})
-        res = json.load(urllib.request.urlopen(req))
-    dt = max(time.time() - t0, 0.01)
-    return "OK %s  %.1f MB / %.0fs (%.1f MB/s)\n     %s" % (
-        res["name"], size / 1048576, dt, size / 1048576 / dt, res["browser_download_url"])
+    last = None
+    for attempt in range(1, 5):
+        t0 = time.time()
+        try:
+            with open(exe, "rb") as f:
+                req = urllib.request.Request(url, data=f.read(), method="POST",
+                                             headers={**HDR, "Content-Type": "application/octet-stream"})
+                res = json.load(urllib.request.urlopen(req, timeout=1800))
+            dt = max(time.time() - t0, 0.01)
+            return "OK %s  %.1f MB / %.0fs (%.1f MB/s)\n     %s" % (
+                res["name"], size / 1048576, dt, size / 1048576 / dt, res["browser_download_url"])
+        except Exception as e:                      # 大文件上传常被中途掐断，重试即可
+            last = e
+            print("  ! 第 %d 次上传失败: %s" % (attempt, e), flush=True)
+            time.sleep(3 * attempt)
+    return "FAILED %s  最后一次: %s" % (name, last)
 
 
 if __name__ == "__main__":

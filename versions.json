@@ -3,10 +3,21 @@
   "repo": "https://github.com/jiangyexiaoxiao/flowwall-releases",
   "source_repo": "https://github.com/jiangyexiaoxiao/FlowWall",
   "manifest_version": 1,
-  "latest": "1.6.1",
-  "updated": "2026-11-30",
+  "latest": "1.6.3",
+  "updated": "2026-12-01",
   "note": "安装包作为 Release 附件分发（单文件超 GitHub 100MB 限制，不能进仓库正文）。下载后可用 sha256 校验完整性。",
   "versions": [
+    {
+      "version": "1.6.3",
+      "date": "2026-12-01",
+      "tag": "v1.6.3",
+      "asset": "FlowWall-1.6.3.exe",
+      "size": 113753447,
+      "size_mb": 108.5,
+      "sha256": "5eb57513e39c3362a65a5a43bbaba3047ec778bea909f413f316e33599f8bbc0",
+      "download_url": "https://github.com/jiangyexiaoxiao/flowwall-releases/releases/download/v1.6.3/FlowWall-1.6.3.exe",
+      "note": "修复「窗口挂上了但桌面看不见」：改挂 WorkerW 壁纸层（Progman 无重定向位图，DWM 不参与合成）。新增 verify-desktop-visible 抓合成结果验证；快捷方式改名「动动妖妖灵(版本号)」"
+    },
     {
       "version": "1.6.1",
       "date": "2026-11-30",
@@ -57,7 +68,7 @@
       "tag": "v1.3.0",
       "asset": "FlowWall-1.3.0.exe",
       "size": 218107699,
-      "size_mb": 208.0,
+      "size_mb": 208,
       "sha256": "857ce152089f2f915e9eb6113b50fcdfbd05655cd17351b7f246127fd94da1e8",
       "download_url": "https://github.com/jiangyexiaoxiao/flowwall-releases/releases/download/v1.3.0/FlowWall-1.3.0.exe",
       "note": "桌面挂载稳定性收尾：全屏误判、重启恢复、watchDog 看护"
@@ -68,7 +79,7 @@
       "tag": "v1.2.0",
       "asset": "FlowWall-1.2.0.exe",
       "size": 218104414,
-      "size_mb": 208.0,
+      "size_mb": 208,
       "sha256": "5748906776048fbd0ed3e6452510405543cdf5fa2dd7707f7a129b65d4b715d9",
       "download_url": "https://github.com/jiangyexiaoxiao/flowwall-releases/releases/download/v1.2.0/FlowWall-1.2.0.exe",
       "note": "桌面层级挂载重做：按 Progman → SHELLDLL_DefView → WorkerW 找宿主，修掉左上角黑块"
@@ -90,7 +101,7 @@
       "tag": "v1.0.0",
       "asset": "FlowWall-1.0.0.exe",
       "size": 121627137,
-      "size_mb": 116.0,
+      "size_mb": 116,
       "sha256": "ed2f35c80fe6b56a2bd6d849d44f9a57a2a282efbfd395daf2bd631f5b0968f7",
       "download_url": "https://github.com/jiangyexiaoxiao/flowwall-releases/releases/download/v1.0.0/FlowWall-1.0.0.exe",
       "note": "初版：本地视频循环播放、可打包"
