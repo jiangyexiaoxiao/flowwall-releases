@@ -106,5 +106,25 @@
       "download_url": "https://github.com/jiangyexiaoxiao/flowwall-releases/releases/download/v1.0.0/FlowWall-1.0.0.exe",
       "note": "初版：本地视频循环播放、可打包"
     }
-  ]
+  ],
+  "mobile": {
+    "product": "动动妖妖灵 — 动态壁纸（安卓版）",
+    "source_repo": "https://github.com/jiangyexiaoxiao/FlowWall-Mobile",
+    "latest": "0.2.0",
+    "updated": "2026-12-04",
+    "note": "APK 需侧载安装；asset 命名 ddyyl-<版本>.apk（与包名 com.jiangyexiaoxiao.ddyyl 一致）。下载后用 sha256 校验完整性。",
+    "versions": [
+      {
+        "version": "0.2.0",
+        "date": "2026-12-04",
+        "tag": "mobile-v0.2.0",
+        "asset": "ddyyl-0.2.0.apk",
+        "size": 6194514,
+        "size_mb": 5.9,
+        "sha256": "70c16c2779efbcce88928aea19c2c60632a5fa8e285fc306e0f9441df422dce4",
+        "download_url": "https://github.com/jiangyexiaoxiao/flowwall-releases/releases/download/mobile-v0.2.0/ddyyl-0.2.0.apk",
+        "note": "首个 release 签名包。图片导入（EXIF 转正、支持 jpg/png/heic/gif/webp）；画面填充三档可选（铺满裁剪/完整显示/模糊填充），默认不再模糊；平板竖屏往返与电脑模式多屏适配；缩略图纯 cover 裁剪。一加 Ace 3 未实测。"
+      }
+    ]
+  }
 }
