@@ -110,10 +110,21 @@
   "mobile": {
     "product": "动动妖妖灵 — 动态壁纸（安卓版）",
     "source_repo": "https://github.com/jiangyexiaoxiao/FlowWall-Mobile",
-    "latest": "0.2.0",
-    "updated": "2026-12-04",
+    "latest": "0.3.0",
+    "updated": "2026-12-06",
     "note": "APK 需侧载安装；asset 命名 ddyyl-<版本>.apk（与包名 com.jiangyexiaoxiao.ddyyl 一致）。下载后用 sha256 校验完整性。",
     "versions": [
+      {
+        "version": "0.3.0",
+        "date": "2026-12-06",
+        "tag": "mobile-v0.3.0",
+        "asset": "ddyyl-0.3.0.apk",
+        "size": 4983758,
+        "size_mb": 4.8,
+        "sha256": "7143238f00f2b08b58c54145c000a454431809a2acf6f377f695d9590b4e737e",
+        "download_url": "https://github.com/jiangyexiaoxiao/flowwall-releases/releases/download/mobile-v0.3.0/ddyyl-0.3.0.apk",
+        "note": "移除全部预置壁纸素材（首启一次性清库迁移，老安装自动清理）；主页仿电脑版布局（顶栏 + 壁纸库计数），设置独立成页（画面填充三档即时生效 + 关于）。一加 Ace 3 未实测。"
+      },
       {
         "version": "0.2.0",
         "date": "2026-12-04",
